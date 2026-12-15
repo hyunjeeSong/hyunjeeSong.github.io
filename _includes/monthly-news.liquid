@@ -1,0 +1,14 @@
+<div class="news">
+  <table class="table table-sm table-borderless">
+    {% assign updates = site.news | sort: 'date' | reverse %}
+    {% assign count = include.limit | default: updates.size %}
+    {% for item in updates limit: count %}
+      <tr>
+        <th scope="row" style="width: 20%; white-space: nowrap">
+          <time datetime="{{ item.date | date: '%Y-%m' }}">{{ item.date | date: '%b %Y' }}</time>
+        </th>
+        <td>{{ item.content | remove: '<p>' | remove: '</p>' }}</td>
+      </tr>
+    {% endfor %}
+  </table>
+</div>
