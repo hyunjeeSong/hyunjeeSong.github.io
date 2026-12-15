@@ -49,4 +49,4 @@ Currently, I am exploring **Vision-Language-Action (VLA) models** and **World Ac
 ## Contact
 
 - Email: [kelly062001@korea.ac.kr](mailto:kelly062001@korea.ac.kr)
-- LinkedIn: [linkedin.com/in/hyunjee-song-3986a528a/](https://www.linkedin.com/in/hyunjee-song-3986a528a/)
+- [LinkedIn](https://www.linkedin.com/in/hyunjee-song-3986a528a/)
