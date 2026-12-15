@@ -1,0 +1,28 @@
+<style>
+  .publications .bibliography .row > .abbr {
+    flex: 0 0 7rem;
+    max-width: 7rem;
+  }
+  .publications .bibliography .row > .col-sm-8 {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  @media (min-width: 576px) {
+    .publications .bibliography .row > .col-sm-8 {
+      flex: 1 1 0;
+      max-width: none;
+    }
+  }
+  .publications .author em {
+    font-weight: 700;
+    font-style: normal;
+    text-decoration: none;
+  }
+</style>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    for (const link of document.querySelectorAll(".publications .links a")) {
+      if (link.textContent.trim() === "HTML") link.textContent = "Project Page";
+    }
+  });
+</script>
