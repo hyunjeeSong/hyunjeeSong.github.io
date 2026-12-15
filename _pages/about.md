@@ -40,10 +40,10 @@ My research interests include **Computer Vision, Robot Learning, and Embodied AI
 
 Currently, I am exploring **Vision-Language-Action (VLA) models** and **World Action Models (WAMs)**, with a particular focus on how robots can leverage visual and video pretraining to generalize beyond their training experiences.
 
-<h2><a href="{{ '/news/' | relative_url }}" style="color: inherit">News</a></h2>
+## News
 {% include monthly-news.liquid limit=5 %}
 
-<h2><a href="{{ '/publications/' | relative_url }}" style="color: inherit">Selected Publications</a></h2>
+## Selected Publications
 {% include selected_papers.liquid %}
 
 ## Contact
