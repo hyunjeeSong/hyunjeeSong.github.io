@@ -36,7 +36,7 @@ social: false
 
 I am a master’s student in the Department of Artificial Intelligence at Korea University, advised by Prof. Donghyun Kim at the [Universal Transfer Learning Lab (UTL)](https://utl.korea.ac.kr/).
 
-My research interests lie at the intersection of **Computer Vision, Robot Learning, and Embodied AI**. I am fascinated by how humans interact with the physical world, anticipate the consequences of their actions, and continuously adapt their behavior based on feedback. My long-term goal is to endow robots with similar capabilities, enabling them to act effectively in unfamiliar and dynamic environments.
+My research interests include **Computer Vision, Robot Learning, and Embodied AI**. I am particularly interested in how humans anticipate the outcomes of their actions and adapt their behavior through continuous interaction with the physical world. My long-term goal is to build robots that can do the same, even in unfamiliar and dynamic environments.
 
 Currently, I am exploring **Vision-Language-Action (VLA) models** and **World Action Models (WAMs)**, with a particular focus on how robots can leverage visual and video pretraining to generalize beyond their training experiences.
 
