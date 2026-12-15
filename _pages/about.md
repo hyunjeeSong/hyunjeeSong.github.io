@@ -8,7 +8,7 @@ profile:
   image: profile.jpg
   image_circular: false
 
-selected_papers: true
+selected_papers: false
 social: false
 ---
 
@@ -42,3 +42,11 @@ Currently, I am exploring **Vision-Language-Action (VLA) models** and **World Ac
 
 <h2><a href="{{ '/news/' | relative_url }}" style="color: inherit">News</a></h2>
 {% include monthly-news.liquid limit=5 %}
+
+<h2><a href="{{ '/publications/' | relative_url }}" style="color: inherit">Selected Publications</a></h2>
+{% include selected_papers.liquid %}
+
+## Contact
+
+- Email: [kelly062001@korea.ac.kr](mailto:kelly062001@korea.ac.kr)
+- LinkedIn: [linkedin.com/in/hyunjee-song-3986a528a/](https://www.linkedin.com/in/hyunjee-song-3986a528a/)
