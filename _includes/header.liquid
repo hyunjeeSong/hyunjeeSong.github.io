@@ -1,1 +1,3 @@
-{% comment %}Navigation is hidden. Remove this override to restore the theme header.{% endcomment %}
+{% if site.enable_progressbar %}
+  <progress id="progress" value="0" aria-label="Reading progress" style="top: 0"></progress>
+{% endif %}
