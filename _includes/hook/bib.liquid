@@ -1,0 +1,8 @@
+{% if entry.shortvenue or entry.workshop %}
+  {% capture entrytype %}
+    {% if entry.shortvenue %}<strong>{{ entry.shortvenue | escape }} {{ entry.year }}</strong>{% endif %}
+    {% if entry.shortvenue and entry.workshop %}<br>{% endif %}
+    {% if entry.workshop %}<em>{{ entry.workshop | escape }}</em>{% endif %}
+  {% endcapture %}
+  {% assign entryyear = '' %}
+{% endif %}
