@@ -57,11 +57,6 @@ ul#tabs a {
   text-shadow: none !important;
 }
 
-.nav > li.disabled > a,
-.nav > li.disabled > a:hover {
-  color: #828892;
-}
-
 .container {
   width: 980px;
   margin-right: auto;
@@ -77,14 +72,6 @@ ul#tabs a {
 
 .navbar {
   border: none;
-}
-
-.navbar-nav > li > .dropdown-menu {
-  margin-top: 0px;
-}
-
-.navbar-nav {
-  margin: 0;
 }
 
 @-webkit-keyframes pulsate {
